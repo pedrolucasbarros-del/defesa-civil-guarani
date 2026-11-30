@@ -1,9 +1,9 @@
 name: Atualizar Dados ANA - Rio Pomba
 
 on:
+  workflow_dispatch: # Mantém o botão "Run workflow" para rodar manualmente
   schedule:
-    # Roda a cada 30 minutos (em UTC)
-    - cron: "*/30 * * * *"
+    - cron: '0 * * * *' # Executa no minuto 0 de cada hora (UTC)
   workflow_dispatch:
     # Permite disparar manualmente pela aba Actions no GitHub
 
