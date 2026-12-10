@@ -9,7 +9,7 @@
   "fonte": "SACE / SGB",
   "situacao": "Cota de Atenção",
   "ultima_medicao_texto": "09/12/2026 14:45",
-  "atualizado_em_utc": "2026-12-09T22:07:06.446246+00:00",
+  "atualizado_em_utc": "2026-12-10T11:07:03.003788+00:00",
   "ultima_leitura": {
     "data_hora_medicao": "2026-12-09 14:45:00",
     "cota_cm": 310.7,
@@ -21,7 +21,7 @@
   },
   "variacao_ultima_leitura_cm": 1.0,
   "tendencia": "estavel",
-  "total_registros": 503,
+  "total_registros": 407,
   "serie": [
     {
       "data_hora_medicao": "2026-12-08 15:00:00",
