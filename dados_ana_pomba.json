@@ -8,129 +8,21 @@
   },
   "fonte": "SACE / SGB",
   "situacao": "Normal",
-  "ultima_medicao_texto": "19/12/2026 15:45",
-  "atualizado_em_utc": "2026-12-19T19:31:43.124496+00:00",
+  "ultima_medicao_texto": "19/12/2026 18:45",
+  "atualizado_em_utc": "2026-12-19T22:47:52.960015+00:00",
   "ultima_leitura": {
-    "data_hora_medicao": "2026-12-19 15:45:00",
-    "cota_cm": 295.3,
+    "data_hora_medicao": "2026-12-19 18:45:00",
+    "cota_cm": 284.6,
     "vazao_m3s": null,
-    "chuva_mm": 295.3,
+    "chuva_mm": 284.6,
     "status_cota": "0",
     "status_vazao": "",
     "status_chuva": "0"
   },
-  "variacao_ultima_leitura_cm": -0.8,
-  "tendencia": "estavel",
-  "total_registros": 747,
+  "variacao_ultima_leitura_cm": -2.0,
+  "tendencia": "baixando",
+  "total_registros": 759,
   "serie": [
-    {
-      "data_hora_medicao": "2026-12-18 16:00:00",
-      "cota_cm": 357.1,
-      "vazao_m3s": null,
-      "chuva_mm": 357.1,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-18 16:15:00",
-      "cota_cm": 358.3,
-      "vazao_m3s": null,
-      "chuva_mm": 358.3,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-18 16:30:00",
-      "cota_cm": 360.6,
-      "vazao_m3s": null,
-      "chuva_mm": 360.6,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-18 16:45:00",
-      "cota_cm": 362.3,
-      "vazao_m3s": null,
-      "chuva_mm": 362.3,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-18 17:00:00",
-      "cota_cm": 363.5,
-      "vazao_m3s": null,
-      "chuva_mm": 363.5,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-18 17:15:00",
-      "cota_cm": 365.4,
-      "vazao_m3s": null,
-      "chuva_mm": 365.4,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-18 17:30:00",
-      "cota_cm": 367.1,
-      "vazao_m3s": null,
-      "chuva_mm": 367.1,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-18 17:45:00",
-      "cota_cm": 368.7,
-      "vazao_m3s": null,
-      "chuva_mm": 368.7,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-18 18:00:00",
-      "cota_cm": 368.4,
-      "vazao_m3s": null,
-      "chuva_mm": 368.4,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-18 18:15:00",
-      "cota_cm": 371.7,
-      "vazao_m3s": null,
-      "chuva_mm": 371.7,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-18 18:30:00",
-      "cota_cm": 371.8,
-      "vazao_m3s": null,
-      "chuva_mm": 371.8,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-18 18:45:00",
-      "cota_cm": 373.3,
-      "vazao_m3s": null,
-      "chuva_mm": 373.3,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
     {
       "data_hora_medicao": "2026-12-18 19:00:00",
       "cota_cm": 375.1,
@@ -883,6 +775,114 @@
       "cota_cm": 295.3,
       "vazao_m3s": null,
       "chuva_mm": 295.3,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-19 16:00:00",
+      "cota_cm": 293.9,
+      "vazao_m3s": null,
+      "chuva_mm": 293.9,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-19 16:15:00",
+      "cota_cm": 292.4,
+      "vazao_m3s": null,
+      "chuva_mm": 292.4,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-19 16:30:00",
+      "cota_cm": 291.6,
+      "vazao_m3s": null,
+      "chuva_mm": 291.6,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-19 16:45:00",
+      "cota_cm": 291.2,
+      "vazao_m3s": null,
+      "chuva_mm": 291.2,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-19 17:00:00",
+      "cota_cm": 292.4,
+      "vazao_m3s": null,
+      "chuva_mm": 292.4,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-19 17:15:00",
+      "cota_cm": 292.7,
+      "vazao_m3s": null,
+      "chuva_mm": 292.7,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-19 17:30:00",
+      "cota_cm": 292.5,
+      "vazao_m3s": null,
+      "chuva_mm": 292.5,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-19 17:45:00",
+      "cota_cm": 289.8,
+      "vazao_m3s": null,
+      "chuva_mm": 289.8,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-19 18:00:00",
+      "cota_cm": 288.3,
+      "vazao_m3s": null,
+      "chuva_mm": 288.3,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-19 18:15:00",
+      "cota_cm": 287.7,
+      "vazao_m3s": null,
+      "chuva_mm": 287.7,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-19 18:30:00",
+      "cota_cm": 286.6,
+      "vazao_m3s": null,
+      "chuva_mm": 286.6,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-19 18:45:00",
+      "cota_cm": 284.6,
+      "vazao_m3s": null,
+      "chuva_mm": 284.6,
       "status_cota": "0",
       "status_vazao": "",
       "status_chuva": "0"
