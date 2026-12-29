@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "29/12/2026 00:39:52",
+  "atualizado_em": "29/12/2026 08:37:55",
   "municipio": "Guarani - MG",
   "codibge": "3128402",
   "estacoes": [
@@ -15,7 +15,7 @@
       "acc96hr": 0.0,
       "codestacao": "312840201A",
       "codibge": 3128402,
-      "datahora": "2026-12-29T03:39:51.477725",
+      "datahora": "2026-12-29T11:37:28.134341",
       "id_estacao": 19393,
       "nome_oficial": "G2-312840201A"
     },
@@ -31,7 +31,7 @@
       "acc96hr": 0.0,
       "codestacao": "312840202A",
       "codibge": 3128402,
-      "datahora": "2026-12-29T03:39:51.477733",
+      "datahora": "2026-12-29T11:37:28.134349",
       "id_estacao": 19394,
       "nome_oficial": "G2-312840202A"
     }
@@ -42,20 +42,20 @@
       "acc12hr": 0.0,
       "acc1hr": null,
       "acc24hr": 0.0,
-      "acc3hr": 0.0,
+      "acc3hr": null,
       "acc48hr": 0.0,
       "acc6hr": 0.0,
       "acc72hr": 0.0,
       "acc96hr": 0.0,
       "codestacao": "58729800",
       "codibge": 3128402,
-      "datahora": "2026-12-29T03:39:46.926197",
+      "datahora": "2026-12-29T11:37:24.155904",
       "id_estacao": 11744
     },
     {
       "acc120hr": 0.0,
       "acc12hr": 0.0,
-      "acc1hr": 0.0,
+      "acc1hr": null,
       "acc24hr": 0.0,
       "acc3hr": 0.0,
       "acc48hr": 0.0,
@@ -64,7 +64,7 @@
       "acc96hr": 0.0,
       "codestacao": "58730001",
       "codibge": 3128402,
-      "datahora": "2026-12-29T03:39:46.926207",
+      "datahora": "2026-12-29T11:37:24.155911",
       "id_estacao": 11745
     },
     {
@@ -72,14 +72,14 @@
       "acc12hr": 0.0,
       "acc1hr": null,
       "acc24hr": 0.0,
-      "acc3hr": 0.0,
+      "acc3hr": null,
       "acc48hr": 0.0,
       "acc6hr": 0.0,
       "acc72hr": 0.0,
       "acc96hr": 0.0,
       "codestacao": "58730080",
       "codibge": 3128402,
-      "datahora": "2026-12-29T03:39:46.926217",
+      "datahora": "2026-12-29T11:37:24.155919",
       "id_estacao": 11746
     },
     {
@@ -87,29 +87,29 @@
       "acc12hr": 0.0,
       "acc1hr": null,
       "acc24hr": 0.0,
-      "acc3hr": 0.0,
+      "acc3hr": null,
       "acc48hr": 0.0,
       "acc6hr": 0.0,
       "acc72hr": 0.0,
-      "acc96hr": 0.2,
+      "acc96hr": 0.0,
       "codestacao": "58731000",
       "codibge": 3128402,
-      "datahora": "2026-12-29T03:39:46.926226",
+      "datahora": "2026-12-29T11:37:24.155927",
       "id_estacao": 11749
     },
     {
-      "acc120hr": 0.8,
+      "acc120hr": 0.6,
       "acc12hr": 0.0,
       "acc1hr": null,
       "acc24hr": 0.0,
-      "acc3hr": 0.0,
+      "acc3hr": null,
       "acc48hr": 0.0,
       "acc6hr": 0.0,
       "acc72hr": 0.0,
-      "acc96hr": 0.4,
+      "acc96hr": 0.0,
       "codestacao": "58731300",
       "codibge": 3128402,
-      "datahora": "2026-12-29T03:39:46.926236",
+      "datahora": "2026-12-29T11:37:24.155934",
       "id_estacao": 11750
     },
     {
@@ -124,7 +124,7 @@
       "acc96hr": 0.0,
       "codestacao": "312840201A",
       "codibge": 3128402,
-      "datahora": "2026-12-29T03:39:51.477725",
+      "datahora": "2026-12-29T11:37:28.134341",
       "id_estacao": 19393,
       "nome_oficial": "G2-312840201A"
     },
@@ -140,7 +140,7 @@
       "acc96hr": 0.0,
       "codestacao": "312840202A",
       "codibge": 3128402,
-      "datahora": "2026-12-29T03:39:51.477733",
+      "datahora": "2026-12-29T11:37:28.134349",
       "id_estacao": 19394,
       "nome_oficial": "G2-312840202A"
     }
