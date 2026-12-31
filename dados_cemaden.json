@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "30/12/2026 18:20:23",
+  "atualizado_em": "30/12/2026 22:48:16",
   "municipio": "Guarani - MG",
   "codibge": "3128402",
   "estacoes": [
@@ -15,7 +15,7 @@
       "acc96hr": 0.0,
       "codestacao": "312840201A",
       "codibge": 3128402,
-      "datahora": "2026-12-30T21:20:15.097156",
+      "datahora": "2026-12-31T01:48:05.816593",
       "id_estacao": 19393,
       "nome_oficial": "G2-312840201A"
     },
@@ -31,7 +31,7 @@
       "acc96hr": 0.0,
       "codestacao": "312840202A",
       "codibge": 3128402,
-      "datahora": "2026-12-30T21:20:15.097164",
+      "datahora": "2026-12-31T01:48:05.816603",
       "id_estacao": 19394,
       "nome_oficial": "G2-312840202A"
     }
@@ -49,7 +49,7 @@
       "acc96hr": 0.0,
       "codestacao": "58729800",
       "codibge": 3128402,
-      "datahora": "2026-12-30T21:20:11.899310",
+      "datahora": "2026-12-31T01:48:02.645322",
       "id_estacao": 11744
     },
     {
@@ -64,7 +64,7 @@
       "acc96hr": 0.0,
       "codestacao": "58730001",
       "codibge": 3128402,
-      "datahora": "2026-12-30T21:20:11.899317",
+      "datahora": "2026-12-31T01:48:02.645330",
       "id_estacao": 11745
     },
     {
@@ -79,7 +79,7 @@
       "acc96hr": 0.0,
       "codestacao": "58730080",
       "codibge": 3128402,
-      "datahora": "2026-12-30T21:20:11.899324",
+      "datahora": "2026-12-31T01:48:02.645339",
       "id_estacao": 11746
     },
     {
@@ -94,7 +94,7 @@
       "acc96hr": 0.0,
       "codestacao": "58731000",
       "codibge": 3128402,
-      "datahora": "2026-12-30T21:20:11.899332",
+      "datahora": "2026-12-31T01:48:02.645347",
       "id_estacao": 11749
     },
     {
@@ -109,7 +109,7 @@
       "acc96hr": 0.4,
       "codestacao": "58731300",
       "codibge": 3128402,
-      "datahora": "2026-12-30T21:20:11.899339",
+      "datahora": "2026-12-31T01:48:02.645355",
       "id_estacao": 11750
     },
     {
@@ -124,7 +124,7 @@
       "acc96hr": 0.0,
       "codestacao": "312840201A",
       "codibge": 3128402,
-      "datahora": "2026-12-30T21:20:15.097156",
+      "datahora": "2026-12-31T01:48:05.816593",
       "id_estacao": 19393,
       "nome_oficial": "G2-312840201A"
     },
@@ -140,7 +140,7 @@
       "acc96hr": 0.0,
       "codestacao": "312840202A",
       "codibge": 3128402,
-      "datahora": "2026-12-30T21:20:15.097164",
+      "datahora": "2026-12-31T01:48:05.816603",
       "id_estacao": 19394,
       "nome_oficial": "G2-312840202A"
     }
