@@ -8,273 +8,21 @@
   },
   "fonte": "SACE / SGB",
   "situacao": "Normal",
-  "ultima_medicao_texto": "31/12/2026 19:45",
-  "atualizado_em_utc": "2026-12-31T23:59:46.689695+00:00",
+  "ultima_medicao_texto": "01/01/2027 02:45",
+  "atualizado_em_utc": "2027-01-01T06:32:38.905701+00:00",
   "ultima_leitura": {
-    "data_hora_medicao": "2026-12-31 19:45:00",
-    "cota_cm": 195.6,
+    "data_hora_medicao": "2027-01-01 02:45:00",
+    "cota_cm": 195.4,
     "vazao_m3s": null,
-    "chuva_mm": 195.6,
+    "chuva_mm": 195.4,
     "status_cota": "0",
     "status_vazao": "",
     "status_chuva": "0"
   },
-  "variacao_ultima_leitura_cm": -0.3,
+  "variacao_ultima_leitura_cm": 0.0,
   "tendencia": "estavel",
-  "total_registros": 763,
+  "total_registros": 695,
   "serie": [
-    {
-      "data_hora_medicao": "2026-12-30 20:00:00",
-      "cota_cm": 198.1,
-      "vazao_m3s": null,
-      "chuva_mm": 198.1,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 20:15:00",
-      "cota_cm": 198.4,
-      "vazao_m3s": null,
-      "chuva_mm": 198.4,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 20:30:00",
-      "cota_cm": 198.3,
-      "vazao_m3s": null,
-      "chuva_mm": 198.3,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 20:45:00",
-      "cota_cm": 198.6,
-      "vazao_m3s": null,
-      "chuva_mm": 198.6,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 21:00:00",
-      "cota_cm": 198.4,
-      "vazao_m3s": null,
-      "chuva_mm": 198.4,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 21:15:00",
-      "cota_cm": 198.3,
-      "vazao_m3s": null,
-      "chuva_mm": 198.3,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 21:30:00",
-      "cota_cm": 198.5,
-      "vazao_m3s": null,
-      "chuva_mm": 198.5,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 21:45:00",
-      "cota_cm": 198.6,
-      "vazao_m3s": null,
-      "chuva_mm": 198.6,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 22:00:00",
-      "cota_cm": 198.8,
-      "vazao_m3s": null,
-      "chuva_mm": 198.8,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 22:15:00",
-      "cota_cm": 198.1,
-      "vazao_m3s": null,
-      "chuva_mm": 198.1,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 22:30:00",
-      "cota_cm": 198.4,
-      "vazao_m3s": null,
-      "chuva_mm": 198.4,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 22:45:00",
-      "cota_cm": 199.2,
-      "vazao_m3s": null,
-      "chuva_mm": 199.2,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 23:00:00",
-      "cota_cm": 198.7,
-      "vazao_m3s": null,
-      "chuva_mm": 198.7,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 23:15:00",
-      "cota_cm": 198.3,
-      "vazao_m3s": null,
-      "chuva_mm": 198.3,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 23:30:00",
-      "cota_cm": 198.6,
-      "vazao_m3s": null,
-      "chuva_mm": 198.6,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-30 23:45:00",
-      "cota_cm": 198.3,
-      "vazao_m3s": null,
-      "chuva_mm": 198.3,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-31 00:00:00",
-      "cota_cm": 198.1,
-      "vazao_m3s": null,
-      "chuva_mm": 198.1,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-31 00:15:00",
-      "cota_cm": 198.2,
-      "vazao_m3s": null,
-      "chuva_mm": 198.2,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-31 00:30:00",
-      "cota_cm": 198.3,
-      "vazao_m3s": null,
-      "chuva_mm": 198.3,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-31 00:45:00",
-      "cota_cm": 198.0,
-      "vazao_m3s": null,
-      "chuva_mm": 198.0,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-31 01:00:00",
-      "cota_cm": 197.8,
-      "vazao_m3s": null,
-      "chuva_mm": 197.8,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-31 01:15:00",
-      "cota_cm": 198.1,
-      "vazao_m3s": null,
-      "chuva_mm": 198.1,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-31 01:30:00",
-      "cota_cm": 197.4,
-      "vazao_m3s": null,
-      "chuva_mm": 197.4,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-31 01:45:00",
-      "cota_cm": 197.4,
-      "vazao_m3s": null,
-      "chuva_mm": 197.4,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-31 02:00:00",
-      "cota_cm": 197.6,
-      "vazao_m3s": null,
-      "chuva_mm": 197.6,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-31 02:15:00",
-      "cota_cm": 197.7,
-      "vazao_m3s": null,
-      "chuva_mm": 197.7,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-31 02:30:00",
-      "cota_cm": 197.8,
-      "vazao_m3s": null,
-      "chuva_mm": 197.8,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
-    {
-      "data_hora_medicao": "2026-12-31 02:45:00",
-      "cota_cm": 197.5,
-      "vazao_m3s": null,
-      "chuva_mm": 197.5,
-      "status_cota": "0",
-      "status_vazao": "",
-      "status_chuva": "0"
-    },
     {
       "data_hora_medicao": "2026-12-31 03:00:00",
       "cota_cm": 197.5,
@@ -883,6 +631,258 @@
       "cota_cm": 195.6,
       "vazao_m3s": null,
       "chuva_mm": 195.6,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 20:00:00",
+      "cota_cm": 195.7,
+      "vazao_m3s": null,
+      "chuva_mm": 195.7,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 20:15:00",
+      "cota_cm": 195.9,
+      "vazao_m3s": null,
+      "chuva_mm": 195.9,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 20:30:00",
+      "cota_cm": 195.7,
+      "vazao_m3s": null,
+      "chuva_mm": 195.7,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 20:45:00",
+      "cota_cm": 195.9,
+      "vazao_m3s": null,
+      "chuva_mm": 195.9,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 21:00:00",
+      "cota_cm": 196.3,
+      "vazao_m3s": null,
+      "chuva_mm": 196.3,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 21:15:00",
+      "cota_cm": 196.3,
+      "vazao_m3s": null,
+      "chuva_mm": 196.3,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 21:30:00",
+      "cota_cm": 196.0,
+      "vazao_m3s": null,
+      "chuva_mm": 196.0,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 21:45:00",
+      "cota_cm": 196.0,
+      "vazao_m3s": null,
+      "chuva_mm": 196.0,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 22:00:00",
+      "cota_cm": 196.2,
+      "vazao_m3s": null,
+      "chuva_mm": 196.2,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 22:15:00",
+      "cota_cm": 195.9,
+      "vazao_m3s": null,
+      "chuva_mm": 195.9,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 22:30:00",
+      "cota_cm": 196.1,
+      "vazao_m3s": null,
+      "chuva_mm": 196.1,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 22:45:00",
+      "cota_cm": 196.1,
+      "vazao_m3s": null,
+      "chuva_mm": 196.1,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 23:00:00",
+      "cota_cm": 196.4,
+      "vazao_m3s": null,
+      "chuva_mm": 196.4,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 23:15:00",
+      "cota_cm": 196.3,
+      "vazao_m3s": null,
+      "chuva_mm": 196.3,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 23:30:00",
+      "cota_cm": 196.2,
+      "vazao_m3s": null,
+      "chuva_mm": 196.2,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2026-12-31 23:45:00",
+      "cota_cm": 195.8,
+      "vazao_m3s": null,
+      "chuva_mm": 195.8,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2027-01-01 00:00:00",
+      "cota_cm": 196.0,
+      "vazao_m3s": null,
+      "chuva_mm": 196.0,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2027-01-01 00:15:00",
+      "cota_cm": 195.7,
+      "vazao_m3s": null,
+      "chuva_mm": 195.7,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2027-01-01 00:30:00",
+      "cota_cm": 196.1,
+      "vazao_m3s": null,
+      "chuva_mm": 196.1,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2027-01-01 00:45:00",
+      "cota_cm": 196.0,
+      "vazao_m3s": null,
+      "chuva_mm": 196.0,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2027-01-01 01:00:00",
+      "cota_cm": 195.8,
+      "vazao_m3s": null,
+      "chuva_mm": 195.8,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2027-01-01 01:15:00",
+      "cota_cm": 195.6,
+      "vazao_m3s": null,
+      "chuva_mm": 195.6,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2027-01-01 01:30:00",
+      "cota_cm": 195.8,
+      "vazao_m3s": null,
+      "chuva_mm": 195.8,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2027-01-01 01:45:00",
+      "cota_cm": 195.7,
+      "vazao_m3s": null,
+      "chuva_mm": 195.7,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2027-01-01 02:00:00",
+      "cota_cm": 195.9,
+      "vazao_m3s": null,
+      "chuva_mm": 195.9,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2027-01-01 02:15:00",
+      "cota_cm": 195.5,
+      "vazao_m3s": null,
+      "chuva_mm": 195.5,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2027-01-01 02:30:00",
+      "cota_cm": 195.4,
+      "vazao_m3s": null,
+      "chuva_mm": 195.4,
+      "status_cota": "0",
+      "status_vazao": "",
+      "status_chuva": "0"
+    },
+    {
+      "data_hora_medicao": "2027-01-01 02:45:00",
+      "cota_cm": 195.4,
+      "vazao_m3s": null,
+      "chuva_mm": 195.4,
       "status_cota": "0",
       "status_vazao": "",
       "status_chuva": "0"
